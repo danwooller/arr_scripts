@@ -2,7 +2,9 @@
 Description=Run ALPSTUGA Time Sync Daily at 3 AM
 
 [Timer]
-OnCalendar=*-*-* 03:00:00
+OnBootSec=20min
+OnUnitActiveSec=1h
+#OnCalendar=*-*-* 03:00:00
 Persistent=true
 
 [Install]

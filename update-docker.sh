@@ -99,7 +99,7 @@ if [ -n "$ROOT_COMPOSE" ]; then
     fi
 fi
 
-for dir in /opt/*/ ; do
+for dir in /opt /opt/*/ ; do
     COMPOSE_FILE=$(find_compose "$dir")
     
     if [ -n "$COMPOSE_FILE" ]; then
