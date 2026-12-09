@@ -15,7 +15,7 @@ sudo apt autoremove -y
 # 2. Restart and Update Docker
 log "Updating containers..."
 # This loop finds every directory in /opt that contains a docker-compose.yml
-for dir in /opt/*/ ; do
+for dir in /opt /opt/*/ ; do
     if [ -f "${dir}docker-compose.yml" ] || [ -f "${dir}docker-compose.yaml" ]; then
         log "Updating project in $dir..."
         cd "$dir"
