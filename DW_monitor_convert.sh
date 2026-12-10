@@ -31,6 +31,7 @@ log_start "$SOURCE_DIR"
 while true; do
     flatten_source_dir "$SOURCE_DIR"
     rm -f $CONVERT_DIR/* $WORKING_DIR/*
+    find $SOURCE_DIR -type f \( -name "*.nfo" -o -name "*.txt" \) -delete
     weekly_delete_files "$DIR_MEDIA_HOLD" "7"
     weekly_delete_files "$DIR_MEDIA_FINISHED" "7"
     weekly_delete_files "$DIR_MEDIA_YOUTUBE" "7"
