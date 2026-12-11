@@ -17,7 +17,7 @@ mkdir -p "$DIR_MEDIA_UBUNTU9_CONVERT"
 # Check if local directory exists and is not empty
 if [ -d "$LOCAL_DIR" ] && [ "$(ls -A "$LOCAL_DIR")" ]; then
     # Copy only .mp4 files recursively, preserving directory structure
-    rsync -av --include='*/' --include='*.mp4' --exclude='*' "$LOCAL_DIR/" "$DIR_MEDIA_UBUNTU9_CONVERT/"
+    rsync -av --exclude='incomplete/' --include='*/' --include='*.mp4' --exclude='*' "$LOCAL_DIR/" "$DIR_MEDIA_UBUNTU9_CONVERT/"
 
     # Wipe the local downloads directory clean (deletes synced mp4s and everything else)
     rm -rf "${LOCAL_DIR:?}"/*
