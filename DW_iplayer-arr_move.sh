@@ -20,5 +20,6 @@ if [ -d "$LOCAL_DIR" ] && [ "$(ls -A "$LOCAL_DIR")" ]; then
     rsync -av --exclude='incomplete/' --include='*/' --include='*.mp4' --exclude='*' "$LOCAL_DIR/" "$DIR_MEDIA_UBUNTU9_CONVERT/"
 
     # Wipe the local downloads directory clean (deletes synced mp4s and everything else)
-    rm -rf "${LOCAL_DIR:?}"/*
+    find "$LOCAL_DIR" -mindepth 1 -maxdepth 1 ! -name 'incomplete' -exec rm -rf -- {} +
+
 fi
