@@ -1,0 +1,10 @@
+[Unit]
+Description=Run iplayer-arr move every 5 mins
+
+[Timer]
+OnBootSec=1h0min
+OnUnitActiveSec=5m
+Persistent=true
+
+[Install]
+WantedBy=timers.target
