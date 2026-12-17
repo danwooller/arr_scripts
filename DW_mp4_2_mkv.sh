@@ -87,5 +87,5 @@ for TARGET_DIR in "${WATCH_DIRS[@]}"; do
         fi
     done
     plex_library_update "$PLEX_MOVIES_SRC" "$PLEX_MOVIES_NAME"
-    plex_library_update "$PLEX_4KMOVIES_SRC" "$PLEX_4KMOVIES_NAME"
+#    plex_library_update "$PLEX_4KMOVIES_SRC" "$PLEX_4KMOVIES_NAME"
 done
