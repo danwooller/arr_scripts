@@ -69,7 +69,8 @@ fi
 
 # --- Helper Function to find Compose files ---
 find_compose() {
-    sudo find "$1" -maxdepth 1 \( -name "docker-compose.yml" -o -name "docker-compose.yaml" \) 2>/dev/null | head -n 1
+#    sudo find "$1" -maxdepth 1 \( -name "docker-compose.yml" -o -name "docker-compose.yaml" \) 2>/dev/null | head -n 1
+    sudo find "$1" -maxdepth 1 \( -name "docker-compose.yaml" \) 2>/dev/null | head -n 1
 }
 
 # 4. Pre-fetch Images (with Error Logging)
